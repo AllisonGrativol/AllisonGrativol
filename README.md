@@ -1,16 +1,17 @@
-## Hi there 👋
+```python
+print("Welcome to my GitHub 👋")
+```
 
-<!--
-**AllisonGrativol/AllisonGrativol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+- 🛡️ Focused on **Cybersecurity** & ethical hacking — lab and authorized use only
+- 💻 Building projects with **Python, Java, JavaScript & CSS**
+- 🤖 Passionate about **Automation & Applied AI**
+- 🐧 Linux user, learning by building
+- 📍 Based in Bom Jardim, Rio de Janeiro, Brazil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,cpp,linux,git,github" alt="Python, Java, JavaScript, HTML, CSS, C++, Linux, Git and GitHub" />
+</p>
